@@ -295,6 +295,27 @@
         "A clean productivity interface that surfaces priorities at a glance.",
       role: "Frontend development and UI screens.",
       tech: ["HTML", "CSS", "Bootstrap", "Bootstrap Icons"]
+    },
+    {
+      num: "14",
+      title: "BookPilot",
+      type: "Booking Platform / SaaS",
+      source: GH + "/bookpilot",
+      live: "https://ehabmahmoudramadan-crypto.github.io/bookpilot/",
+      tagline:
+        "A booking platform for service businesses — services with real durations and prices, staff hours that hold, deposits that cut no-shows, and a public booking page customers use without an account.",
+      problem:
+        "Service businesses lose money to no-shows and double bookings when the calendar, the staff hours and the public booking page are three separate things.",
+      approach:
+        "One calendar as the source of truth: services, staff hours, bookings, deposits and reports all read from the same schedule.",
+      challenge:
+        "Keeping deposits, no-show fees and utilisation reports honest when the schedule changes by drag and drop.",
+      solution:
+        "A week calendar you can drag to reschedule, online bookings that land on it instantly, deposits and no-show fees tracked per booking, and reports computed from the same calendar.",
+      result:
+        "A working booking product — public booking page, staff-side calendar, deposits and revenue reporting in one place.",
+      role: "Full-stack build: data model, calendar engine, booking flow and reporting.",
+      tech: ["Next.js", "React", "TypeScript"]
     }
   ];
 
@@ -547,6 +568,25 @@
         "واجهة إنتاجية نظيفة تُبرز الأولويات بنظرة واحدة.",
       role: "تطوير الواجهة الأمامية وشاشات الواجهة.",
       tech: ["HTML", "CSS", "Bootstrap", "Bootstrap Icons"]
+    },
+    {
+      title: "بوك بايلوت",
+      type: "منصة حجوزات / SaaS",
+      source: GH + "/bookpilot",
+      tagline:
+        "منصة حجوزات للأعمال الخدمية — خدمات بمدد وأسعار حقيقية، ومواعيد عمل للفريق تصمد، وعربون يقلل عدم الحضور، وصفحة حجز عامة يستخدمها العميل بدون حساب.",
+      problem:
+        "الأعمال الخدمية تخسر من عدم الحضور والحجز المزدوج عندما يكون التقويم ومواعيد الفريق وصفحة الحجز العامة ثلاثة أشياء منفصلة.",
+      approach:
+        "تقويم واحد كمصدر للحقيقة: الخدمات ومواعيد الفريق والحجوزات والعرابين والتقارير تقرأ من نفس الجدول.",
+      challenge:
+        "الحفاظ على دقة العرابين ورسوم عدم الحضور وتقارير الاستخدام والجدول يتغير بالسحب.",
+      solution:
+        "تقويم أسبوعي يمكن سحبه لإعادة الجدولة، وحجوزات أونلاين تظهر عليه فورًا، وعرابين ورسوم متابعة لكل حجز، وتقارير محسوبة من نفس التقويم.",
+      result:
+        "منتج حجوزات عامل: صفحة حجز عامة، وتقويم للفريق، وعرابين وتقارير إيرادات في مكان واحد.",
+      role: "بناء متكامل: نموذج البيانات، محرك التقويم، مسار الحجز والتقارير.",
+      tech: ["Next.js", "React", "TypeScript"]
     }
   ];
 
@@ -627,6 +667,7 @@
       "ptype-11": "SOCIAL UI / BOOTSTRAP",
       "ptype-12": "CALCULATOR UI / BOOTSTRAP",
       "ptype-13": "PRODUCTIVITY UI / BOOTSTRAP",
+      "ptype-14": "BOOKING PLATFORM / SAAS",
       "p-open": "OPEN ↗",
       "sec-journey": "05 / JOURNEY",
       "journey-note": "A CONTINUOUS BUILD",
@@ -789,6 +830,7 @@
       "ptype-11": "واجهة اجتماعية / Bootstrap",
       "ptype-12": "واجهة حاسبة / Bootstrap",
       "ptype-13": "واجهة إنتاجية / Bootstrap",
+      "ptype-14": "منصة حجوزات / SaaS",
       "p-open": "افتح ↗",
       "sec-journey": "05 / الرحلة",
       "journey-note": "بناء متواصل",
@@ -1429,3 +1471,4 @@
     portraitFallback();
   });
 })();
+
