@@ -345,7 +345,7 @@
       source: GH + "/docuflow",
       live: "https://ehabmahmoudramadan-crypto.github.io/docuflow/",
       tagline:
-        "An office for paperwork: quotations, invoices, contracts and reports generated from templates, approved in order, and signed off by the client without opening a word processor.",
+        "An office for paperwork: quotations, invoices, contracts and reports generated from templates, approved in order, and signed off by the client in a portal link they open without an account.",
       problem:
         "Small offices build quotations and contracts by hand in a word processor, so the same document exists in several versions and nobody can say which one the client actually approved.",
       approach:
@@ -353,10 +353,10 @@
       challenge:
         "Running a real approval chain over documents that keep changing, while keeping every version and every decision against the version it was made on.",
       solution:
-        "Eight document types with ready templates and a block-based template builder; documents move through review, manager approval and client sign-off with each decision recorded; PDF export from the same rendering; customers, workflows and an archive around it.",
+        "Eight document types with ready templates and a block-based template builder; documents move through review, manager approval and client sign-off with each decision recorded; a client portal link per document, where the client reads it, downloads the PDF and approves or requests changes without an account; customers, workflows and an archive around it.",
       result:
         "A working document office: the demo workspace holds 10 documents across 8 types, with 4 waiting on approval, 2 out with clients and 1 finally approved, all read from the database.",
-      role: "Full-stack build: document and version model, template builder, approval chain, PDF export and the client sign-off flow.",
+      role: "Full-stack build: document and version model, template builder, approval chain, PDF export and the client portal sign-off flow.",
       tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
     }
   ];
@@ -654,7 +654,7 @@
       type: "أتمتة مستندات / SaaS",
       source: GH + "/docuflow",
       tagline:
-        "مكتب للورقيات: عروض أسعار وفواتير وعقود وتقارير تتولّد من قوالب، وتتوالى موافقاتها بالترتيب، ويوقّعها العميل بدون فتح برنامج كتابة.",
+        "مكتب للورقيات: عروض أسعار وفواتير وعقود وتقارير تتولّد من قوالب، وتتوالى موافقاتها بالترتيب، ويوقّعها العميل من رابط بوابة يفتحه بدون حساب.",
       problem:
         "المكاتب الصغيرة تبني العروض والعقود باليد في برنامج كتابة، فيوجد المستند نفسه بعدة نسخ ولا أحد يعرف أيّ نسخة وافق عليها العميل.",
       approach:
@@ -662,10 +662,10 @@
       challenge:
         "تشغيل مسار موافقات حقيقي على مستندات متغيرة، مع الحفاظ على كل نسخة وكل قرار مربوط بالنسخة التي اتّخذ عليها.",
       solution:
-        "ثمانية أنواع مستندات بقوالب جاهزة ومنشئ قوالب بالبلوكات؛ والمستند يمر بالمراجعة ثم موافقة المدير ثم توقيع العميل وكل قرار مسجّل؛ وتصدير PDF من نفس العرض؛ والعملاء والمسارات والأرشيف حوله.",
+        "ثمانية أنواع مستندات بقوالب جاهزة ومنشئ قوالب بالبلوكات؛ والمستند يمر بالمراجعة ثم موافقة المدير ثم توقيع العميل وكل قرار مسجّل؛ وتصدير PDF من نفس العرض؛ ورابط بوابة لكل مستند يقرأه العميل وينزّل الـ PDF ويوافق أو يطلب تعديلات بدون حساب؛ والعملاء والمسارات والأرشيف حوله.",
       result:
-        "مكتب مستندات عامل: مساحة العرض بها 10 مستندات في 8 أنواع، منها 4 في انتطار الموافقة و2 عند العملاء و81 معتمد نهائيًا، كلها مقروءة من قاعدة البيانات.",
-      role: "بناء متكامل: نموذج المستند والنسخ، منشئ القوالب، مسار الموافقات، تصدير PDF ومسار توقيع العميل.",
+        "مكتب مستندات عامل: مساحة العرض بها 10 مستندات في 8 أنواع، منها 4 في انتطار الموافقة و2 عند العملاء و1 معتمد نهائيًا، كلها مقروءة من قاعدة البيانات.",
+      role: "بناء متكامل: نموذج المستند والنسخ، منشئ القوالب، مسار الموافقات، تصدير PDF وبوابة توقيع العميل.",
       tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
     }
   ];
