@@ -316,6 +316,27 @@
         "A working booking product — public booking page, staff-side calendar, deposits and revenue reporting in one place.",
       role: "Full-stack build: data model, calendar engine, booking flow and reporting.",
       tech: ["Next.js", "React", "TypeScript"]
+    },
+    {
+      num: "15",
+      title: "StockPilot",
+      type: "Inventory SaaS / Supabase",
+      source: GH + "/stockpilot",
+      live: "https://ehabmahmoudramadan-crypto.github.io/stockpilot/",
+      tagline:
+        "Inventory for small business: products and variants, stock held separately per location, a ledger that never rewrites history, low-stock alerts, suppliers and purchase orders, stocktakes, and movement and value reports.",
+      problem:
+        "Small businesses run stock on spreadsheets, so the count at each location drifts and nobody can say what a reorder actually needs.",
+      approach:
+        "Every unit is a movement with a reason. Stock on hand is the ledger's total, per product, per variant and per location, so the number cannot disagree with the history behind it.",
+      challenge:
+        "Keeping stock per location, variants, purchase orders and stocktake corrections consistent without letting any of them edit history.",
+      solution:
+        "Supabase Postgres with row-level security so each workspace only reads its own rows; stock in and out writes ledger entries, low-stock alerts read the reorder points, stocktakes post their own corrections, and reports are sums over the ledger.",
+      result:
+        "A working inventory product: the demo workspace holds 29 products across 4 locations, with stock value, the low-stock list and open purchase orders read live from the database.",
+      role: "Full-stack build: schema and row-level security, ledger, alerts, purchase orders and reporting.",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"]
     }
   ];
 
@@ -587,6 +608,25 @@
         "منتج حجوزات عامل: صفحة حجز عامة، وتقويم للفريق، وعرابين وتقارير إيرادات في مكان واحد.",
       role: "بناء متكامل: نموذج البيانات، محرك التقويم، مسار الحجز والتقارير.",
       tech: ["Next.js", "React", "TypeScript"]
+    },
+    {
+      title: "ستوك بايلوت",
+      type: "منصة مخزون / Supabase",
+      source: GH + "/stockpilot",
+      tagline:
+        "إدارة مخزون للأعمال الصغيرة: منتجات ومتغيرات، ورصيد منفصل لكل فرع، وسجل حركات لا يعدّل التاريخ، وتنبيهات نقص، وموردين وأوامر شراء، وجرد، وتقارير حركة وقيمة.",
+      problem:
+        "الأعمال الصغيرة تدير المخزون على إكسل، فالرصيد في كل فرع يختلف والحقيقة تضيع.",
+      approach:
+        "كل وحدة حركة بسبب. الرصيد هو مجموع السجل، لكل منتج ومتغير وفرع، فالرقم لا يخالف الحركات وراه.",
+      challenge:
+        "الحفاظ على اتساق الرصيد بين الفروع والمتغيرات وأوامر الشراء وتسويات الجرد بدون تعديل التاريخ.",
+      solution:
+        "قاعدة بيانات Supabase Postgres بصلاحيات على مستوى الصفوف (RLS) فكل مساحة عمل تقرأ صفوفها فقط؛ الدخول والخروج يكتب حركة، وتنبيهات النقص تقرأ حدود إعادة الطلب، والجرد يسجّل تصحيحاته، والتقارير مجاميع على السجل.",
+      result:
+        "منتج مخزون عامل: 29 منتجًا في 4 فروع داخل مساحة العرض، وقيمة المخزون وقائمة النقص وأوامر الشراء كلها مقروءة مباشرة من قاعدة البيانات.",
+      role: "بناء متكامل: المخطط وRLS، السجل، التنبيهات، أوامر الشراء والتقارير.",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"]
     }
   ];
 
@@ -668,6 +708,7 @@
       "ptype-12": "CALCULATOR UI / BOOTSTRAP",
       "ptype-13": "PRODUCTIVITY UI / BOOTSTRAP",
       "ptype-14": "BOOKING PLATFORM / SAAS",
+      "ptype-15": "INVENTORY SAAS / SUPABASE",
       "p-open": "OPEN ↗",
       "sec-journey": "05 / JOURNEY",
       "journey-note": "A CONTINUOUS BUILD",
@@ -831,6 +872,7 @@
       "ptype-12": "واجهة حاسبة / Bootstrap",
       "ptype-13": "واجهة إنتاجية / Bootstrap",
       "ptype-14": "منصة حجوزات / SaaS",
+      "ptype-15": "منصة مخزون / Supabase",
       "p-open": "افتح ↗",
       "sec-journey": "05 / الرحلة",
       "journey-note": "بناء متواصل",
@@ -1471,4 +1513,5 @@
     portraitFallback();
   });
 })();
+
 
