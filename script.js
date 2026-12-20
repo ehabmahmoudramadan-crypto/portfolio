@@ -337,6 +337,27 @@
         "A working inventory product: the demo workspace holds 29 products across 4 locations, with stock value, the low-stock list and open purchase orders read live from the database.",
       role: "Full-stack build: schema and row-level security, ledger, alerts, purchase orders and reporting.",
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"]
+    },
+    {
+      num: "16",
+      title: "DocuFlow",
+      type: "Document Automation / SaaS",
+      source: GH + "/docuflow",
+      live: "https://ehabmahmoudramadan-crypto.github.io/docuflow/",
+      tagline:
+        "An office for paperwork: quotations, invoices, contracts and reports generated from templates, approved in order, and signed off by the client without opening a word processor.",
+      problem:
+        "Small offices build quotations and contracts by hand in a word processor, so the same document exists in several versions and nobody can say which one the client actually approved.",
+      approach:
+        "A document is data plus a template. The template holds the blocks, the document holds the values, and every change becomes a version, so the text and the approval trail never drift apart.",
+      challenge:
+        "Running a real approval chain over documents that keep changing, while keeping every version and every decision against the version it was made on.",
+      solution:
+        "Eight document types with ready templates and a block-based template builder; documents move through review, manager approval and client sign-off with each decision recorded; PDF export from the same rendering; customers, workflows and an archive around it.",
+      result:
+        "A working document office: the demo workspace holds 10 documents across 8 types, with 4 waiting on approval, 2 out with clients and 1 finally approved, all read from the database.",
+      role: "Full-stack build: document and version model, template builder, approval chain, PDF export and the client sign-off flow.",
+      tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
     }
   ];
 
@@ -627,6 +648,25 @@
         "منتج مخزون عامل: 29 منتجًا في 4 فروع داخل مساحة العرض، وقيمة المخزون وقائمة النقص وأوامر الشراء كلها مقروءة مباشرة من قاعدة البيانات.",
       role: "بناء متكامل: المخطط وRLS، السجل، التنبيهات، أوامر الشراء والتقارير.",
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"]
+    },
+    {
+      title: "دوكيو فلو",
+      type: "أتمتة مستندات / SaaS",
+      source: GH + "/docuflow",
+      tagline:
+        "مكتب للورقيات: عروض أسعار وفواتير وعقود وتقارير تتولّد من قوالب، وتتوالى موافقاتها بالترتيب، ويوقّعها العميل بدون فتح برنامج كتابة.",
+      problem:
+        "المكاتب الصغيرة تبني العروض والعقود باليد في برنامج كتابة، فيوجد المستند نفسه بعدة نسخ ولا أحد يعرف أيّ نسخة وافق عليها العميل.",
+      approach:
+        "المستند بيانات زائد قالب. القالب يحمل البلوكات والمستند يحمل القيم، وكل تعديل يصير نسخة، فلا يفترق النص عن سجل الموافقات.",
+      challenge:
+        "تشغيل مسار موافقات حقيقي على مستندات متغيرة، مع الحفاظ على كل نسخة وكل قرار مربوط بالنسخة التي اتّخذ عليها.",
+      solution:
+        "ثمانية أنواع مستندات بقوالب جاهزة ومنشئ قوالب بالبلوكات؛ والمستند يمر بالمراجعة ثم موافقة المدير ثم توقيع العميل وكل قرار مسجّل؛ وتصدير PDF من نفس العرض؛ والعملاء والمسارات والأرشيف حوله.",
+      result:
+        "مكتب مستندات عامل: مساحة العرض بها 10 مستندات في 8 أنواع، منها 4 في انتطار الموافقة و2 عند العملاء و81 معتمد نهائيًا، كلها مقروءة من قاعدة البيانات.",
+      role: "بناء متكامل: نموذج المستند والنسخ، منشئ القوالب، مسار الموافقات، تصدير PDF ومسار توقيع العميل.",
+      tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
     }
   ];
 
@@ -709,6 +749,7 @@
       "ptype-13": "PRODUCTIVITY UI / BOOTSTRAP",
       "ptype-14": "BOOKING PLATFORM / SAAS",
       "ptype-15": "INVENTORY SAAS / SUPABASE",
+      "ptype-16": "DOCUMENT AUTOMATION / SAAS",
       "p-open": "OPEN ↗",
       "sec-journey": "05 / JOURNEY",
       "journey-note": "A CONTINUOUS BUILD",
@@ -873,6 +914,7 @@
       "ptype-13": "واجهة إنتاجية / Bootstrap",
       "ptype-14": "منصة حجوزات / SaaS",
       "ptype-15": "منصة مخزون / Supabase",
+      "ptype-16": "أتمتة مستندات / SaaS",
       "p-open": "افتح ↗",
       "sec-journey": "05 / الرحلة",
       "journey-note": "بناء متواصل",
@@ -1513,5 +1555,6 @@
     portraitFallback();
   });
 })();
+
 
 
