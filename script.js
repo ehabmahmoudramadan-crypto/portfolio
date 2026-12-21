@@ -358,6 +358,27 @@
         "A working document office: the demo workspace holds 10 documents across 8 types, with 4 waiting on approval, 2 out with clients and 1 finally approved, all read from the database.",
       role: "Full-stack build: document and version model, template builder, approval chain, PDF export and the client portal sign-off flow.",
       tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
+    },
+    {
+      num: "17",
+      title: "MetricHub",
+      type: "Agency Reporting / SaaS",
+      source: GH + "/metrichub",
+      live: "https://ehabmahmoudramadan-crypto.github.io/metrichub/",
+      tagline:
+        "Reporting for agencies: every client workspace in one view, dashboards built without code, scheduled PDF and CSV reports, and alerts on the numbers that matter.",
+      problem:
+        "An agency running a dozen clients keeps each client's numbers in a different tool, so the weekly report is rebuilt by hand every time and a drop goes unnoticed until the client finds it.",
+      approach:
+        "A workspace per client, one shape of data for every source, and a dashboard that is a saved set of widgets rather than code. The same rows feed the screen, the scheduled report and the alert.",
+      challenge:
+        "Keeping each client's data isolated while one team switches between all of them, and serving a read-only share link that cannot reach the tables.",
+      solution:
+        "A Next.js app over Supabase Postgres with row-level security on the organisation id; dashboards assembled by drag and drop, reports exported to PDF and CSV on a schedule, threshold alerts, a data-health page for failed syncs, and a public dashboard share served by a security-definer function so the link never exposes a table.",
+      result:
+        "A working reporting product: the demo workspace holds four client workspaces and 120 days of rows, with revenue, ad spend, sessions and conversion read live, alongside dashboards, scheduled reports and alerts.",
+      role: "Full-stack build: schema and row-level security, dashboard builder, scheduled reports, alerts, data health and the public share link.",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Recharts"]
     }
   ];
 
@@ -667,6 +688,25 @@
         "مكتب مستندات عامل: مساحة العرض بها 10 مستندات في 8 أنواع، منها 4 في انتطار الموافقة و2 عند العملاء و1 معتمد نهائيًا، كلها مقروءة من قاعدة البيانات.",
       role: "بناء متكامل: نموذج المستند والنسخ، منشئ القوالب، مسار الموافقات، تصدير PDF وبوابة توقيع العميل.",
       tech: ["React", "TypeScript", "Vite", "Supabase", "jsPDF"]
+    },
+    {
+      title: "ميترك هَب",
+      type: "تقارير وكالات / SaaS",
+      source: GH + "/metrichub",
+      tagline:
+        "تقارير للوكالات: كل مساحة عميل في مكان واحد، ولوحات تُبنى بدون كود، وتقارير PDF وCSV تخرج في موعدها، وتنبيهات على الأرقام المهمة.",
+      problem:
+        "الوكالة التي تدير عشرات العملاء تحفظ أرقام كل عميل في أداة مختلفة، فيُعاد التقرير الأسبوعي باليد كل مرة، والهبوط لا يُلاحظ إلا من العميل.",
+      approach:
+        "مساحة لكل عميل، وشكل بيانات واحد لكل مصدر، واللوحة مجموعة عناصر محفوظة لا كود. نفس الصفوف تغذي الشاشة والتقرير المجدول والتنبيه.",
+      challenge:
+        "عزل بيانات كل عميل عن الآخر مع تنقّل الفريق بينها كلها، وتقديم رابط مشاركة للقراءة فقط لا يصل إلى الجداول.",
+      solution:
+        "تطبيق Next.js على Supabase Postgres بصلاحيات على مستوى الصفوف على معرّف المؤسسة؛ لوحات تُبنى بالسحب والإفلات، وتقارير تُصدَّر PDF وCSV في مواعيدها، وتنبيهات على الحدود، وصفحة صحة بيانات للفشل في المزامنة، ورابط لوحة عام يُقدَّم من دالة security-definer فلا يكشف أي جدول.",
+      result:
+        "منتج تقارير عامل: مساحة العرض بها أربع مساحات عملاء و120 يومًا من الصفوف، والإيراد والإنفاق على الإعلانات والزيارات ونسبة التحويل مقروءة مباشرة، مع لوحات وتقارير مجدولة وتنبيهات.",
+      role: "بناء متكامل: المخطط وRLS، منشئ اللوحات، التقارير المجدولة، التنبيهات، صحة البيانات ورابط المشاركة العام.",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Recharts"]
     }
   ];
 
@@ -750,6 +790,7 @@
       "ptype-14": "BOOKING PLATFORM / SAAS",
       "ptype-15": "INVENTORY SAAS / SUPABASE",
       "ptype-16": "DOCUMENT AUTOMATION / SAAS",
+      "ptype-17": "AGENCY REPORTING / SAAS",
       "p-open": "OPEN ↗",
       "sec-journey": "05 / JOURNEY",
       "journey-note": "A CONTINUOUS BUILD",
@@ -915,6 +956,7 @@
       "ptype-14": "منصة حجوزات / SaaS",
       "ptype-15": "منصة مخزون / Supabase",
       "ptype-16": "أتمتة مستندات / SaaS",
+      "ptype-17": "تقارير وكالات / SaaS",
       "p-open": "افتح ↗",
       "sec-journey": "05 / الرحلة",
       "journey-note": "بناء متواصل",
